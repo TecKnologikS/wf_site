@@ -1,0 +1,87 @@
+/* World Flag site: same identity as the app (cobalt accent, cool neutral background, Barlow Condensed for display).
+   Fonts are self-hosted (SIL OFL 1.1, see fonts/BarlowCondensed-LICENSE.txt): no third-party requests, no cookies. */
+
+@font-face { font-family: "Barlow Condensed"; font-weight: 600; font-style: normal; font-display: swap; src: url("fonts/BarlowCondensed-SemiBold.ttf") format("truetype"); }
+@font-face { font-family: "Barlow Condensed"; font-weight: 700; font-style: normal; font-display: swap; src: url("fonts/BarlowCondensed-Bold.ttf") format("truetype"); }
+
+:root {
+  --bg: #f4f6f8;
+  --surface: #ffffff;
+  --ink: #16202c;
+  --muted: #586474;
+  --line: #d3dae3;
+  --blue: #3a55c8;
+  --band: #e3e8fa;
+  --radius: 14px;
+  --max: 760px;
+  --display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #10141c; --surface: #1a202b; --ink: #eef2f7; --muted: #a3aebd; --line: #2f394a;
+    --blue: #8fa4ff; --band: #222b4a;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 17px; line-height: 1.6;
+}
+a { color: var(--blue); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 4px; }
+
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+header.site { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; gap: 12px; }
+.brand { display: flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 700; font-size: 26px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.brand img { width: 30px; height: 30px; }
+nav.site { display: flex; flex-wrap: wrap; justify-content: flex-end; }
+nav.site a { color: var(--muted); text-decoration: none; margin-left: 16px; font-size: 15px; font-weight: 600; }
+nav.site a:hover, nav.site a[aria-current="page"] { color: var(--ink); }
+@media (max-width: 420px) { .brand { font-size: 22px; } nav.site a { margin-left: 12px; font-size: 14px; } }
+
+/* Landing */
+.hero { padding: 28px 0 12px; text-align: center; }
+.hero h1 { font-family: var(--display); font-weight: 700; font-size: clamp(38px, 9vw, 58px); line-height: 1.02; letter-spacing: .01em; text-transform: uppercase; margin: 22px 0 14px; }
+.hero p.lead { color: var(--muted); font-size: 19px; margin: 0 auto 26px; max-width: 34em; }
+
+.button {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 52px; padding: 10px 28px; border-radius: 12px;
+  font-weight: 700; font-size: 17px; text-decoration: none;
+  background: var(--blue); color: #fff;
+}
+@media (prefers-color-scheme: dark) { .button { color: #10141c; } }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+.price-note { color: var(--muted); font-size: 15px; margin: 12px 0 0; }
+
+.features { display: grid; gap: 14px; margin: 36px 0 20px; }
+@media (min-width: 600px) { .features { grid-template-columns: 1fr 1fr; } }
+.feature { background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--blue); border-radius: var(--radius); padding: 16px 20px 18px; }
+.feature h3 { margin: 0 0 4px; font-family: var(--display); font-size: 22px; letter-spacing: .03em; text-transform: uppercase; }
+.feature p { margin: 0; color: var(--muted); }
+
+.pricing { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; margin: 0 0 44px; }
+.pricing h2 { font-family: var(--display); font-size: 26px; text-transform: uppercase; letter-spacing: .03em; margin: 0 0 6px; }
+.pricing ul { margin: 0; padding-left: 20px; }
+
+/* Text pages */
+.doc h1 { font-family: var(--display); font-weight: 700; font-size: 42px; line-height: 1.05; text-transform: uppercase; letter-spacing: .02em; margin: 28px 0 6px; }
+.doc .updated { color: var(--muted); margin: 0 0 18px; }
+.doc .summary { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--blue); border-radius: var(--radius); padding: 16px 20px; margin: 0 0 8px; }
+.doc h2 { font-family: var(--display); font-size: 27px; letter-spacing: .02em; margin: 34px 0 6px; }
+.doc h3 { font-size: 18px; margin: 20px 0 4px; }
+.doc ul { padding-left: 22px; }
+.doc table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 8px 0; }
+.doc th, .doc td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+.doc th { color: var(--muted); font-weight: 700; }
+.table-wrap { overflow-x: auto; }
+
+footer.site { border-top: 1px solid var(--line); margin-top: 40px; padding: 22px 0 40px; color: var(--muted); font-size: 14px; }
+footer.site nav a { color: var(--muted); margin-right: 16px; display: inline-block; }
+footer.site p { margin: 8px 0 0; }
+.app-icon { width: 160px; height: 160px; display: block; margin: 0 auto 12px; border-radius: 36px; box-shadow: 0 10px 24px rgba(22, 32, 44, .22); }
