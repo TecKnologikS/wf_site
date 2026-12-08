@@ -98,9 +98,9 @@ HOME = {
       <section class="hero">
 {app_icon("")}
         <h1>Flags, capitals,<br>197 countries.</h1>
-        <p class="lead">Travel the world and test your general knowledge: an atlas of all 197 countries, solo quizzes and a two-player duel on a single phone. On iPhone, iPad and Mac.</p>
+        <p class="lead">Travel the world and test your general knowledge: an atlas of all 197 countries, solo quizzes and a two-player duel on a single phone. On iPhone, iPad, Mac and, soon, Android.</p>
         {store_button('en')}
-        <p class="price-note">Free, with ads. An Android version is coming soon to Google Play.</p>
+        <p class="price-note">Free, with ads. iOS: on the App Store. Android: coming soon to Google Play.</p>
       </section>
 
       <section class="features" aria-label="Features">
@@ -125,9 +125,9 @@ HOME = {
       <section class="hero">
 {app_icon("../")}
         <h1>Drapeaux, capitales,<br>197 pays.</h1>
-        <p class="lead">Fais le tour du monde et teste ta culture générale : un atlas des 197 pays, des quiz en solo et un duel à deux sur un même téléphone. Sur iPhone, iPad et Mac.</p>
+        <p class="lead">Fais le tour du monde et teste ta culture générale : un atlas des 197 pays, des quiz en solo et un duel à deux sur un même téléphone. Sur iPhone, iPad, Mac et, bientôt, Android.</p>
         {store_button('fr')}
-        <p class="price-note">Gratuite, avec des pubs. Une version Android arrive bientôt sur Google Play.</p>
+        <p class="price-note">Gratuite, avec des pubs. iOS : sur l’App Store. Android : bientôt sur Google Play.</p>
       </section>
 
       <section class="features" aria-label="Fonctionnalités">
@@ -180,155 +180,161 @@ PRIVACY = {
     "en": f"""    <main class="doc">
       <h1>Privacy policy</h1>
       <p class="updated">Last updated: {UPDATED['en']}</p>
-      <p class="summary"><strong>In short:</strong> World Flag has no account and no server of its own. Your answers, scores and streak stay on your device, and the country data is built into the app. The app shows ads through Google AdMob, which collects data to serve and measure ads, and personalises them only if you agree. The app is available on iPhone, iPad and Mac (as an iPad app), and an Android version is coming; this policy covers them all. The app does not use your location, camera or microphone.</p>
+      <p class="summary"><strong>In short:</strong> World Flag has no account and no server of its own. Your answers, scores and streak stay on your device, and the country data is built into the app. The app shows ads through Google AdMob, which collects data to serve and measure ads, and personalises them only if you agree. The app does not use your location, camera or microphone. This page has a part common to all platforms, then a part for iOS (iPhone, iPad, Mac) and a part for Android.</p>
+      <p class="toc">On this page: <a href="#common">All platforms</a> · <a href="#ios">iOS (iPhone, iPad, Mac)</a> · <a href="#android">Android</a></p>
 
-      <h2>1. Who is responsible</h2>
+      <h2 id="common">All platforms</h2>
+
+      <h3>1. Who is responsible</h3>
       <p>World Flag and this website are published by TecKnologikS, data controller under the General Data Protection Regulation (GDPR). Contact for any question about your data: <a href="mailto:{MAIL}">{MAIL}</a>.</p>
 
-      <h2>2. Data stored on your device</h2>
-      <p>Your progress (your answers, your scores, your best time-trial score and your daily-challenge streak) is stored only on your device, in the app. There is no account, no sign-up, no analytics tool, and TecKnologikS has no server that receives this data. Deleting the app erases it. On Android, the system backup (Google backup) is enabled in the app: if backup is on in your device settings, Google may store the app’s data in your Google account and restore it when you set up a new device, under Google’s own privacy policy.</p>
+      <h3>2. Data stored on your device</h3>
+      <p>Your progress (your answers, your scores, your best time-trial score and your daily-challenge streak) is stored only on your device, in the app. There is no account, no sign-up, no analytics tool, and TecKnologikS has no server that receives this data. Deleting the app erases it.</p>
 
-      <h2>3. Country data</h2>
+      <h3>3. Country data</h3>
       <p>The data on the 197 countries (flags, capitals, currencies, figures, country pages) is embedded in the app: the atlas and the quizzes work without sending anything.</p>
 
-      <h2>4. Advertising (Google AdMob)</h2>
-      <p>The app shows banners and an interstitial ad, provided by Google AdMob through the Google Mobile Ads SDK, the only third-party SDK in the app. On iPhone, iPad and Mac, it is the Google Mobile Ads SDK for iOS; on Android, the Google Mobile Ads SDK for Android. The SDK collects the following data:</p>
+      <h3>4. Advertising (Google AdMob) and consent</h3>
+      <p>The app shows banners and an interstitial ad, provided by Google AdMob through the Google Mobile Ads SDK, the only third-party SDK in the app. The SDK collects the following data:</p>
       {table(('Data', 'Purpose'), ADMOB_ROWS_EN)}
-      <p>This data may be used to track you across apps and websites of other companies, only with your permission (see below). Learn more in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and in <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
+      <p>This data may be used to track you across apps and websites of other companies, only with your permission. Learn more in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and in <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.</p>
+      <p><strong>Where Google’s consent platform requires it (the European Economic Area, the United Kingdom and Switzerland)</strong>, a consent form (Google User Messaging Platform, UMP) is shown on the first screen that displays an ad. You can accept, refuse or choose by purpose. If you refuse, ads may still be shown, without personalisation.</p>
 
-      <h3>Your consent</h3>
-      <ul>
-        <li><strong>Where Google’s consent platform requires it (in particular the European Economic Area, the United Kingdom and Switzerland)</strong>, a consent form (Google User Messaging Platform, UMP) is shown on the first screen that displays an ad. You can accept, refuse or choose by purpose. If you refuse, ads may still be shown, without personalisation.</li>
-        <li><strong>On iOS</strong>, after the consent form, the system asks whether the app may use your advertising identifier (App Tracking Transparency). The app explains that your advertising identifier is used to show you more relevant ads, which keep the app free. If you refuse, the advertising identifier is not shared.</li>
-        <li><strong>On Android</strong>, there is no separate tracking prompt: the consent form above is the step that applies. The advertising identifier is the one managed by Android and used by the Google Mobile Ads SDK; you can reset or delete it in your device settings (see section 8).</li>
-      </ul>
-
-      <h2>5. Service providers</h2>
+      <h3>5. Service providers</h3>
       {table(('Provider', 'Role'), [
           ("Google LLC / Google Ireland Ltd", "Ads (AdMob) and the consent form (User Messaging Platform)"),
-          ("Apple Inc.", "App Store distribution, App Tracking Transparency"),
+          ("Apple Inc.", "App Store distribution, App Tracking Transparency (iOS)"),
           ("Google LLC / Google Ireland Ltd", "Google Play distribution (Android version, coming soon)"),
           ("GitHub, Inc. (United States)", "Hosting of this website (technical connection data such as your IP address)"),
       ])}
       <p>Some providers are located outside the European Union. These transfers are covered by the safeguards provided by the GDPR (in particular the EU–US Data Privacy Framework or standard contractual clauses).</p>
 
-      <h2>6. Legal bases</h2>
+      <h3>6. Legal bases</h3>
       <ul>
         <li>Your consent: personalised ads, the advertising identifier, and storing or reading information on your device for advertising.</li>
         <li>Our legitimate interest: showing non-personalised ads that keep the app free, and measuring and protecting them against fraud.</li>
       </ul>
 
-      <h2>7. How long</h2>
+      <h3>7. How long</h3>
       <ul>
         <li>Progress: on your device, until you delete the app.</li>
         <li>Advertising data: kept by Google under its own retention rules.</li>
         <li>Data received by Apple or Google Play: kept under their own rules.</li>
       </ul>
 
-      <h2 id="changing">8. Changing your choices and deleting your data</h2>
+      <h3 id="changing">8. Withdrawing your consent, deleting your data, your rights</h3>
       <ul>
-        <li><strong>Consent for ads:</strong> open the app’s settings and tap “Ad privacy” to open the consent form again and change or withdraw your choice at any time. This row appears only where Google’s consent platform requires it.</li>
-        <li><strong>Advertising identifier (iOS):</strong> iOS Settings → Privacy &amp; Security → Tracking, then turn off World Flag.</li>
-        <li><strong>Android:</strong> advertising identifier: Android Settings → Privacy → Ads, where you can reset or delete it (wording varies by device).</li>
-        <li><strong>Progress:</strong> delete the app. On Android, you can also turn off Google backup in your device settings.</li>
+        <li><strong>Changing or withdrawing your consent for ads:</strong> delete the app, then install it again: the consent form will be shown again on the first screen that displays an ad. On Android, Google backup can restore your previous choice: turn off the app’s backup in your device settings, or delete it from your Google backup, before reinstalling (see the Android part below). You can also write to <a href="mailto:{MAIL}">{MAIL}</a>.</li>
+        <li><strong>Your data:</strong> delete the app. TecKnologikS has no account and no user database, so there is nothing else to delete on our side.</li>
+        <li><strong>Your rights:</strong> you have the right to access, rectify, erase, object to, restrict and port your data, and to withdraw your consent. To exercise them, write to <a href="mailto:{MAIL}">{MAIL}</a>. For data held by Google or Apple, you can also contact them directly. You can lodge a complaint with your data protection authority (in France, the CNIL: <a href="https://www.cnil.fr">www.cnil.fr</a>).</li>
       </ul>
-      <p>TecKnologikS has no account and no user database, so there is nothing else to delete on our side.</p>
 
-      <h2>9. Your rights</h2>
-      <p>You have the right to access, rectify, erase, object to, restrict and port your data, and to withdraw your consent. To exercise them, write to <a href="mailto:{MAIL}">{MAIL}</a>. For data held by Google or Apple, you can also contact them directly. You can lodge a complaint with your data protection authority (in France, the CNIL: <a href="https://www.cnil.fr">www.cnil.fr</a>).</p>
+      <h3>9. Children</h3>
+      <p>TecKnologikS does not knowingly collect personal data from children. Parents can turn off tracking in the device settings (see the iOS and Android parts below) and refuse personalised ads in the consent form.</p>
 
-      <h2>10. Children</h2>
-      <p>TecKnologikS does not knowingly collect personal data from children. Parents can turn off tracking in iOS Settings, reset or delete the advertising identifier in Android settings, and refuse personalised ads in the consent form.</p>
-
-      <h2>11. This website</h2>
+      <h3>10. This website</h3>
       <p>This website sets no cookies and loads no third-party resources.</p>
 
-      <h2>12. Android: permissions and Google libraries</h2>
-      <p>The Android app declares the following permissions, all of them for Google’s advertising library:</p>
+      <h2 id="ios">iOS (iPhone, iPad, Mac)</h2>
+      <p>The app runs on iPhone and iPad, and on Mac with Apple Silicon as an iPad app. On these devices the Google Mobile Ads SDK for iOS is used.</p>
       <ul>
-        <li><strong>Internet access</strong> and <strong>network state</strong>: to load ads.</li>
-        <li><strong>Advertising ID</strong> and the Android ad services (advertising ID, attribution, topics), as well as keeping the device awake and running a foreground service for a short time.</li>
+        <li><strong>App Tracking Transparency:</strong> after the consent form, the system asks whether the app may track you across apps and websites of other companies, that is, use your advertising identifier (IDFA). The app explains that your advertising identifier is used to show you more relevant ads, which keep the app free.</li>
+        <li><strong>The IDFA is used only if you allow it.</strong> If you refuse, the advertising identifier is not shared.</li>
+        <li><strong>Changing your choice:</strong> iOS Settings → Privacy &amp; Security → Tracking, then turn World Flag on or off. To change or withdraw your consent for ads, see section 8.</li>
+        <li><strong>App Store privacy label:</strong> the “App Privacy” section of the App Store page of World Flag lists the data described in this policy (the data collected by Google’s advertising SDK, listed in section 4).</li>
       </ul>
-      <p>The app requests no access to your location, storage, photos, camera, contacts or microphone. It has no in-app purchase and no tracking of its own.</p>
 
-      <h2>13. Changes</h2>
+      <h2 id="android">Android</h2>
+      <p>The Android version is coming soon to Google Play. It uses the Google Mobile Ads SDK for Android.</p>
+      <ul>
+        <li><strong>Advertising identifier:</strong> there is no separate tracking prompt on Android: the consent form (UMP, see section 4) is the step that applies. The advertising identifier is the one managed by Android and used by the Google Mobile Ads SDK.</li>
+        <li><strong>Resetting or deleting it:</strong> Android Settings → Privacy → Ads, or Settings → Google → Ads depending on the device, where you can reset or delete your advertising ID.</li>
+        <li><strong>Permissions:</strong> the app declares the following permissions, all of them for Google’s advertising library: internet access and network state, to load ads; the advertising ID and the Android ad services (advertising ID, attribution, topics); keeping the device awake and running a foreground service for a short time. The app requests no access to your location, storage, photos, camera, contacts or microphone. It has no in-app purchase and no tracking of its own.</li>
+        <li><strong>Backup:</strong> the system backup (Google backup) is enabled in the app. If backup is on in your device settings, Google may store the app’s data in your Google account and restore it when you set up a new device, under Google’s own privacy policy. You can turn it off in your device settings, or delete the app’s data from your Google backup: otherwise a reinstall may restore your previous consent choice (see section 8).</li>
+        <li><strong>Google Play “Data safety”:</strong> the “Data safety” section of the Google Play page of World Flag lists the data described in this policy (the data collected by Google’s advertising SDK, listed in section 4).</li>
+      </ul>
+
+      <h2>Changes</h2>
       <p>If this policy changes, the date at the top of the page will be updated.</p>
     </main>""",
     "fr": f"""    <main class="doc">
       <h1>Politique de confidentialité</h1>
       <p class="updated">Dernière mise à jour : {UPDATED['fr']}</p>
-      <p class="summary"><strong>En bref :</strong> World Flag n’a ni compte ni serveur à lui. Tes réponses, tes scores et ta série restent sur ton appareil, et les données des pays sont embarquées dans l’app. L’app affiche des pubs via Google AdMob, qui collecte des données pour diffuser et mesurer les annonces, et ne les personnalise que si tu es d’accord. L’app existe sur iPhone, iPad et Mac (en tant qu’app iPad), et une version Android arrive ; cette politique les couvre toutes. L’app n’utilise ni ta position, ni ton appareil photo, ni ton micro.</p>
+      <p class="summary"><strong>En bref :</strong> World Flag n’a ni compte ni serveur à lui. Tes réponses, tes scores et ta série restent sur ton appareil, et les données des pays sont embarquées dans l’app. L’app affiche des pubs via Google AdMob, qui collecte des données pour diffuser et mesurer les annonces, et ne les personnalise que si tu es d’accord. L’app n’utilise ni ta position, ni ton appareil photo, ni ton micro. Cette page a une partie commune à toutes les plateformes, puis une partie pour iOS (iPhone, iPad, Mac) et une partie pour Android.</p>
+      <p class="toc">Sur cette page : <a href="#commun">Toutes les plateformes</a> · <a href="#ios">iOS (iPhone, iPad, Mac)</a> · <a href="#android">Android</a></p>
 
-      <h2>1. Responsable du traitement</h2>
+      <h2 id="commun">Toutes les plateformes</h2>
+
+      <h3>1. Responsable du traitement</h3>
       <p>World Flag et ce site sont édités par TecKnologikS, responsable du traitement au sens du Règlement général sur la protection des données (RGPD). Contact pour toute question sur tes données : <a href="mailto:{MAIL}">{MAIL}</a>.</p>
 
-      <h2>2. Données stockées sur ton appareil</h2>
-      <p>Ta progression (tes réponses, tes scores, ton meilleur score du contre-la-montre et ta série du défi du jour) est stockée uniquement sur ton appareil, dans l’app. Il n’y a ni compte, ni inscription, ni outil de statistiques, et TecKnologikS n’a aucun serveur qui reçoive ces données. Supprimer l’app les efface. Sur Android, la sauvegarde du système (sauvegarde Google) est activée dans l’app : si la sauvegarde est activée dans les réglages de ton appareil, Google peut conserver les données de l’app dans ton compte Google et les restaurer quand tu configures un nouvel appareil, selon sa propre politique de confidentialité.</p>
+      <h3>2. Données stockées sur ton appareil</h3>
+      <p>Ta progression (tes réponses, tes scores, ton meilleur score du contre-la-montre et ta série du défi du jour) est stockée uniquement sur ton appareil, dans l’app. Il n’y a ni compte, ni inscription, ni outil de statistiques, et TecKnologikS n’a aucun serveur qui reçoive ces données. Supprimer l’app les efface.</p>
 
-      <h2>3. Données des pays</h2>
+      <h3>3. Données des pays</h3>
       <p>Les données sur les 197 pays (drapeaux, capitales, monnaies, chiffres, fiches des pays) sont embarquées dans l’app : l’atlas et les quiz fonctionnent sans rien envoyer.</p>
 
-      <h2>4. Publicité (Google AdMob)</h2>
-      <p>L’app affiche des bannières et une publicité interstitielle, fournies par Google AdMob via le SDK Google Mobile Ads, le seul SDK tiers de l’app. Sur iPhone, iPad et Mac, il s’agit du SDK Google Mobile Ads pour iOS ; sur Android, du SDK Google Mobile Ads pour Android. Le SDK collecte les données suivantes :</p>
+      <h3>4. Publicité (Google AdMob) et consentement</h3>
+      <p>L’app affiche des bannières et une publicité interstitielle, fournies par Google AdMob via le SDK Google Mobile Ads, le seul SDK tiers de l’app. Le SDK collecte les données suivantes :</p>
       {table(('Donnée', 'Finalité'), ADMOB_ROWS_FR)}
-      <p>Ces données peuvent servir à te suivre sur les apps et sites d’autres sociétés, uniquement avec ton accord (voir ci-dessous). Pour en savoir plus : <a href="https://policies.google.com/technologies/partner-sites?hl=fr">Comment Google utilise les informations des sites ou applications qui utilisent ses services</a> et <a href="https://policies.google.com/privacy?hl=fr">les règles de confidentialité de Google</a>.</p>
+      <p>Ces données peuvent servir à te suivre sur les apps et sites d’autres sociétés, uniquement avec ton accord. Pour en savoir plus : <a href="https://policies.google.com/technologies/partner-sites?hl=fr">Comment Google utilise les informations des sites ou applications qui utilisent ses services</a> et <a href="https://policies.google.com/privacy?hl=fr">les règles de confidentialité de Google</a>.</p>
+      <p><strong>Là où la plateforme de consentement de Google l’exige (l’Espace économique européen, le Royaume-Uni et la Suisse)</strong>, un formulaire de consentement (Google User Messaging Platform, UMP) s’affiche au premier écran qui affiche une pub. Tu peux accepter, refuser ou choisir finalité par finalité. Si tu refuses, des pubs peuvent quand même s’afficher, sans personnalisation.</p>
 
-      <h3>Ton consentement</h3>
-      <ul>
-        <li><strong>Là où la plateforme de consentement de Google l’exige (notamment l’Espace économique européen, le Royaume-Uni et la Suisse)</strong>, un formulaire de consentement (Google User Messaging Platform, UMP) s’affiche au premier écran qui affiche une pub. Tu peux accepter, refuser ou choisir finalité par finalité. Si tu refuses, des pubs peuvent quand même s’afficher, sans personnalisation.</li>
-        <li><strong>Sur iOS</strong>, après le formulaire de consentement, le système demande si l’app peut utiliser ton identifiant publicitaire (App Tracking Transparency). L’app explique que ton identifiant publicitaire sert à te montrer des pubs plus pertinentes, qui gardent l’app gratuite. Si tu refuses, l’identifiant publicitaire n’est pas partagé.</li>
-        <li><strong>Sur Android</strong>, il n’y a pas de demande de suivi séparée : le formulaire de consentement ci-dessus est l’étape qui s’applique. L’identifiant publicitaire est celui géré par Android et utilisé par le SDK Google Mobile Ads ; tu peux le réinitialiser ou le supprimer dans les réglages de ton appareil (voir section 8).</li>
-      </ul>
-
-      <h2>5. Prestataires</h2>
+      <h3>5. Prestataires</h3>
       {table(('Prestataire', 'Rôle'), [
           ("Google LLC / Google Ireland Ltd", "Publicité (AdMob) et formulaire de consentement (User Messaging Platform)"),
-          ("Apple Inc.", "Distribution sur l’App Store, App Tracking Transparency"),
+          ("Apple Inc.", "Distribution sur l’App Store, App Tracking Transparency (iOS)"),
           ("Google LLC / Google Ireland Ltd", "Distribution sur Google Play (version Android, bientôt)"),
           ("GitHub, Inc. (États-Unis)", "Hébergement de ce site (données techniques de connexion, comme l’adresse IP)"),
       ])}
       <p>Certains prestataires sont situés hors de l’Union européenne. Ces transferts sont encadrés par les garanties prévues par le RGPD (notamment le Data Privacy Framework UE–États-Unis ou des clauses contractuelles types).</p>
 
-      <h2>6. Bases légales</h2>
+      <h3>6. Bases légales</h3>
       <ul>
         <li>Ton consentement : publicité personnalisée, identifiant publicitaire, et stockage ou lecture d’informations sur ton appareil à des fins publicitaires.</li>
         <li>Notre intérêt légitime : afficher des pubs non personnalisées qui gardent l’app gratuite, les mesurer et les protéger contre la fraude.</li>
       </ul>
 
-      <h2>7. Durées de conservation</h2>
+      <h3>7. Durées de conservation</h3>
       <ul>
         <li>Progression : sur ton appareil, jusqu’à ce que tu supprimes l’app.</li>
         <li>Données publicitaires : conservées par Google selon ses propres règles.</li>
         <li>Données reçues par Apple ou Google Play : conservées selon leurs propres règles.</li>
       </ul>
 
-      <h2 id="changer">8. Changer tes choix et supprimer tes données</h2>
+      <h3 id="changer">8. Retirer ton consentement, supprimer tes données, tes droits</h3>
       <ul>
-        <li><strong>Consentement pour la publicité :</strong> ouvre les réglages de l’app et touche « Confidentialité des pubs » pour rouvrir le formulaire et modifier ou retirer ton choix à tout moment. Cette ligne n’apparaît que là où la plateforme de consentement de Google l’exige.</li>
-        <li><strong>Identifiant publicitaire (iOS) :</strong> Réglages iOS → Confidentialité et sécurité → Suivi, puis désactive World Flag.</li>
-        <li><strong>Android :</strong> identifiant publicitaire : Réglages Android → Confidentialité → Annonces, où tu peux le réinitialiser ou le supprimer (libellés variables selon l’appareil).</li>
-        <li><strong>Progression :</strong> supprime l’app. Sur Android, tu peux aussi désactiver la sauvegarde Google dans les réglages de ton appareil.</li>
+        <li><strong>Modifier ou retirer ton consentement pour la publicité :</strong> supprime l’app puis réinstalle-la : le formulaire s’affichera de nouveau au premier écran qui affiche une pub. Sur Android, la sauvegarde Google peut restaurer ton choix précédent : désactive la sauvegarde de l’app dans les réglages de ton appareil, ou supprime-la de ta sauvegarde Google, avant de réinstaller (voir la partie Android ci-dessous). Tu peux aussi écrire à <a href="mailto:{MAIL}">{MAIL}</a>.</li>
+        <li><strong>Tes données :</strong> supprime l’app. TecKnologikS n’a ni compte ni base d’utilisateurs : il n’y a rien d’autre à supprimer de notre côté.</li>
+        <li><strong>Tes droits :</strong> tu disposes d’un droit d’accès, de rectification, d’effacement, d’opposition, de limitation et de portabilité, ainsi que du droit de retirer ton consentement. Pour les exercer, écris à <a href="mailto:{MAIL}">{MAIL}</a>. Pour les données détenues par Google ou Apple, tu peux aussi les contacter directement. Tu peux introduire une réclamation auprès de la CNIL : <a href="https://www.cnil.fr">www.cnil.fr</a>.</li>
       </ul>
-      <p>TecKnologikS n’a ni compte ni base d’utilisateurs : il n’y a rien d’autre à supprimer de notre côté.</p>
 
-      <h2>9. Tes droits</h2>
-      <p>Tu disposes d’un droit d’accès, de rectification, d’effacement, d’opposition, de limitation et de portabilité, ainsi que du droit de retirer ton consentement. Pour les exercer, écris à <a href="mailto:{MAIL}">{MAIL}</a>. Pour les données détenues par Google ou Apple, tu peux aussi les contacter directement. Tu peux introduire une réclamation auprès de la CNIL : <a href="https://www.cnil.fr">www.cnil.fr</a>.</p>
+      <h3>9. Enfants</h3>
+      <p>TecKnologikS ne collecte sciemment aucune donnée personnelle d’enfants. Les parents peuvent désactiver le suivi dans les réglages de l’appareil (voir les parties iOS et Android ci-dessous) et refuser la publicité personnalisée dans le formulaire de consentement.</p>
 
-      <h2>10. Enfants</h2>
-      <p>TecKnologikS ne collecte sciemment aucune donnée personnelle d’enfants. Les parents peuvent désactiver le suivi dans les Réglages iOS, réinitialiser ou supprimer l’identifiant publicitaire dans les réglages Android, et refuser la publicité personnalisée dans le formulaire de consentement.</p>
-
-      <h2>11. Ce site</h2>
+      <h3>10. Ce site</h3>
       <p>Ce site ne dépose aucun cookie et ne charge aucune ressource tierce.</p>
 
-      <h2>12. Android : autorisations et bibliothèques Google</h2>
-      <p>L’app Android déclare les autorisations suivantes, toutes pour la bibliothèque publicitaire de Google :</p>
+      <h2 id="ios">iOS (iPhone, iPad, Mac)</h2>
+      <p>L’app fonctionne sur iPhone et iPad, et sur Mac avec puce Apple en tant qu’app iPad. Sur ces appareils, c’est le SDK Google Mobile Ads pour iOS qui est utilisé.</p>
       <ul>
-        <li><strong>Accès à Internet</strong> et <strong>état du réseau</strong> : pour charger les pubs.</li>
-        <li><strong>Identifiant publicitaire</strong> et services publicitaires d’Android (identifiant publicitaire, attribution, sujets), ainsi que le maintien de l’appareil éveillé et un service au premier plan pour une courte durée.</li>
+        <li><strong>App Tracking Transparency :</strong> après le formulaire de consentement, le système demande si l’app peut te suivre sur les apps et sites d’autres sociétés, c’est-à-dire utiliser ton identifiant publicitaire (IDFA). L’app explique que ton identifiant publicitaire sert à te montrer des pubs plus pertinentes, qui gardent l’app gratuite.</li>
+        <li><strong>L’IDFA n’est utilisé que si tu l’autorises.</strong> Si tu refuses, l’identifiant publicitaire n’est pas partagé.</li>
+        <li><strong>Changer ton choix :</strong> Réglages iOS → Confidentialité et sécurité → Suivi, puis active ou désactive World Flag. Pour modifier ou retirer ton consentement pour les pubs, voir la section 8.</li>
+        <li><strong>Fiche « Confidentialité » de l’App Store :</strong> la section « Confidentialité de l’app » de la page App Store de World Flag reprend les données décrites dans cette politique (les données collectées par le SDK publicitaire de Google, listées à la section 4).</li>
       </ul>
-      <p>L’app ne demande aucun accès à ta position, ton stockage, tes photos, ton appareil photo, tes contacts ni ton micro. Elle n’a aucun achat intégré et aucun suivi qui lui soit propre.</p>
 
-      <h2>13. Modifications</h2>
+      <h2 id="android">Android</h2>
+      <p>La version Android arrive bientôt sur Google Play. Elle utilise le SDK Google Mobile Ads pour Android.</p>
+      <ul>
+        <li><strong>Identifiant publicitaire :</strong> il n’y a pas de demande de suivi séparée sur Android : le formulaire de consentement (UMP, voir section 4) est l’étape qui s’applique. L’identifiant publicitaire est celui géré par Android et utilisé par le SDK Google Mobile Ads.</li>
+        <li><strong>Le réinitialiser ou le supprimer :</strong> Paramètres Android → Confidentialité → Annonces, ou Paramètres → Google → Annonces selon l’appareil, où tu peux réinitialiser ou supprimer ton identifiant publicitaire.</li>
+        <li><strong>Autorisations :</strong> l’app déclare les autorisations suivantes, toutes pour la bibliothèque publicitaire de Google : accès à Internet et état du réseau, pour charger les pubs ; identifiant publicitaire et services publicitaires d’Android (identifiant publicitaire, attribution, sujets) ; maintien de l’appareil éveillé et service au premier plan pour une courte durée. L’app ne demande aucun accès à ta position, ton stockage, tes photos, ton appareil photo, tes contacts ni ton micro. Elle n’a aucun achat intégré et aucun suivi qui lui soit propre.</li>
+        <li><strong>Sauvegarde :</strong> la sauvegarde du système (sauvegarde Google) est activée dans l’app. Si elle est activée dans les réglages de ton appareil, Google peut conserver les données de l’app dans ton compte Google et les restaurer quand tu configures un nouvel appareil, selon sa propre politique de confidentialité. Tu peux la désactiver dans les réglages de ton appareil, ou supprimer les données de l’app de ta sauvegarde Google : sinon, une réinstallation peut restaurer ton choix de consentement précédent (voir section 8).</li>
+        <li><strong>Section « Sécurité des données » de Google Play :</strong> la section « Sécurité des données » de la page Google Play de World Flag reprend les données décrites dans cette politique (les données collectées par le SDK publicitaire de Google, listées à la section 4).</li>
+      </ul>
+
+      <h2>Modifications</h2>
       <p>Si cette politique change, la date en haut de la page sera mise à jour.</p>
     </main>""",
 }
@@ -340,13 +346,13 @@ SUPPORT = {
 
       <h2>Frequently asked questions</h2>
       <h3>How do I change or withdraw my ad consent?</h3>
-      <p>In the app’s settings, tap “Ad privacy” to open the consent form again. The row appears only where Google’s consent platform requires it (in particular in the European Economic Area, the United Kingdom and Switzerland). To turn off ad tracking, go to iOS Settings → Privacy &amp; Security → Tracking; on Android, reset or delete your advertising identifier in Android Settings → Privacy → Ads (wording varies by device). See also <a href="privacy.html#changing">“Changing your choices” in the privacy policy</a>.</p>
+      <p>Delete the app, then install it again: the consent form (shown where Google’s consent platform requires it, in particular in the European Economic Area, the United Kingdom and Switzerland) will appear again on the first screen that displays an ad. On Android, Google backup can restore your previous choice: turn off the app’s backup or delete it from your Google backup first. You can also write to <a href="mailto:{MAIL}">{MAIL}</a>. To turn off ad tracking, go to iOS Settings → Privacy &amp; Security → Tracking; on Android, reset or delete your advertising identifier in Android Settings → Privacy → Ads (or Settings → Google → Ads; wording varies by device). See also <a href="privacy.html#changing">“Changing your choices” in the privacy policy</a>.</p>
       <h3>Where are my scores and my streak?</h3>
       <p>Your progress is stored only on your device. It is not synchronised between your devices, and it is erased when you delete the app. See the <a href="privacy.html">privacy policy</a>.</p>
       <h3>A flag, a capital or a figure looks wrong</h3>
       <p>The country data is built into the app and updated with new versions. To report an error, write to <a href="mailto:{MAIL}">{MAIL}</a> with the country name and what you expected.</p>
-      <h3>Is there an Android version?</h3>
-      <p>It is coming soon to Google Play.</p>
+      <h3>Which platforms is World Flag on?</h3>
+      <p>iOS: iPhone, iPad and Mac (with Apple Silicon, as an iPad app), on the <a href="{STORE}">App Store</a>. Android: coming soon to Google Play.</p>
     </main>""",
     "fr": f"""    <main class="doc">
       <h1>Support</h1>
@@ -354,13 +360,13 @@ SUPPORT = {
 
       <h2>Questions fréquentes</h2>
       <h3>Comment modifier ou retirer mon consentement pour les pubs ?</h3>
-      <p>Dans les réglages de l’app, touche « Confidentialité des pubs » pour rouvrir le formulaire de consentement. La ligne n’apparaît que là où la plateforme de consentement de Google l’exige (notamment dans l’Espace économique européen, au Royaume-Uni et en Suisse). Pour désactiver le suivi publicitaire, va dans Réglages iOS → Confidentialité et sécurité → Suivi ; sur Android, réinitialise ou supprime ton identifiant publicitaire dans Réglages Android → Confidentialité → Annonces (libellés variables selon l’appareil). Voir aussi <a href="confidentialite.html#changer">« Changer tes choix » dans la politique de confidentialité</a>.</p>
+      <p>Supprime l’app puis réinstalle-la : le formulaire de consentement (affiché là où la plateforme de consentement de Google l’exige, notamment dans l’Espace économique européen, au Royaume-Uni et en Suisse) s’affichera de nouveau au premier écran qui affiche une pub. Sur Android, la sauvegarde Google peut restaurer ton choix précédent : désactive d’abord la sauvegarde de l’app ou supprime-la de ta sauvegarde Google. Tu peux aussi écrire à <a href="mailto:{MAIL}">{MAIL}</a>. Pour désactiver le suivi publicitaire, va dans Réglages iOS → Confidentialité et sécurité → Suivi ; sur Android, réinitialise ou supprime ton identifiant publicitaire dans Paramètres Android → Confidentialité → Annonces (ou Paramètres → Google → Annonces ; libellés variables selon l’appareil). Voir aussi <a href="confidentialite.html#changer">« Changer tes choix » dans la politique de confidentialité</a>.</p>
       <h3>Où sont mes scores et ma série ?</h3>
       <p>Ta progression est stockée uniquement sur ton appareil. Elle n’est pas synchronisée entre tes appareils et elle est effacée quand tu supprimes l’app. Voir la <a href="confidentialite.html">politique de confidentialité</a>.</p>
       <h3>Un drapeau, une capitale ou un chiffre semble faux</h3>
       <p>Les données des pays sont embarquées dans l’app et mises à jour avec les nouvelles versions. Pour signaler une erreur, écris à <a href="mailto:{MAIL}">{MAIL}</a> avec le nom du pays et ce que tu attendais.</p>
-      <h3>Y a-t-il une version Android ?</h3>
-      <p>Elle arrive bientôt sur Google Play.</p>
+      <h3>Sur quelles plateformes est World Flag ?</h3>
+      <p>iOS : iPhone, iPad et Mac (avec puce Apple, en tant qu’app iPad), sur l’<a href="{STORE}">App Store</a>. Android : bientôt sur Google Play.</p>
     </main>""",
 }
 

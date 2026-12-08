@@ -85,3 +85,5 @@ footer.site { border-top: 1px solid var(--line); margin-top: 40px; padding: 22px
 footer.site nav a { color: var(--muted); margin-right: 16px; display: inline-block; }
 footer.site p { margin: 8px 0 0; }
 .app-icon { width: 160px; height: 160px; display: block; margin: 0 auto 12px; border-radius: 36px; box-shadow: 0 10px 24px rgba(22, 32, 44, .22); }
+.doc .toc { color: var(--muted); font-size: 15px; margin: 0 0 8px; }
+.doc h2[id] { border-top: 2px solid var(--blue); padding-top: 14px; }
