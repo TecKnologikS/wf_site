@@ -17,7 +17,7 @@ Polices Barlow Condensed auto-hébergées (`assets/fonts`, licence OFL incluse) 
 
 ## À garder à jour
 
-La politique de confidentialité décrit le fonctionnement réel de l'app (consentement UMP au premier écran avec pub, puis ATT sur iOS, ligne « Confidentialité des pubs » des réglages, bannières et interstitiel). Toute évolution qui touche aux données (nouveau SDK, analytics, compte, synchronisation, achat intégré, localisation…) doit être reportée ici avant sa mise en ligne, ainsi que dans la fiche « Confidentialité » d'App Store Connect et le formulaire Sécurité des données de la Play Console. La date `UPDATED` aussi. Quand l'app Android sera publiée : ajouter le lien Google Play (`PLAY`) à l'accueil.
+La politique de confidentialité décrit le fonctionnement réel de l'app (consentement UMP au premier écran avec pub, puis ATT sur iOS, bannières et interstitiel). Toute évolution qui touche aux données (nouveau SDK, analytics, compte, synchronisation, achat intégré, localisation…) doit être reportée ici avant sa mise en ligne, ainsi que dans la fiche « Confidentialité » d'App Store Connect et le formulaire Sécurité des données de la Play Console. La date `UPDATED` aussi. Quand l'app Android sera publiée : ajouter le lien Google Play (`PLAY`) à l'accueil.
 
 Icône : `assets/icon-*.png`, redimensionnée depuis `iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png` du dépôt de l'app. Couleurs : `Palette.swift` (accent cobalt `#3A55C8`, clair ; `#8FA4FF`, sombre).
 
